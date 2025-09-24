@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Website</title>
+    <link rel="stylesheet" href="car.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+
+  <body>
+    <!-- Header Section -->
+    <header class="hero-section">
+      <h1><b>Find Your Perfect <br>Used Car</b></h1>
+      <p><i>Trusted by Maharashtra's Car Buyers & Seller</i></p>
+      <button>Buy Your Car</button>
+      <button>Sell Your Car</button>
+    </header>
+
+    <!-- Buy a Car Section -->
+    <section class="buy-car">
+      <h2>BUY A CAR</h2>
+      <div class="filters">
+        <select id="make">
+          <option>Make</option>
+          <option value="Honda">Honda</option>
+          <option value="Ford">Ford</option>
+          <option value="Maruti Suzuki">Maruti Suzuki</option>
+          <option value="Hyundai">Hyundai</option>
+          <option value="Tata">Tata</option>
+        </select>
+
+        <select id="model">
+          <option>Model</option>
+          <option value="Civic">Civic</option>
+          <option value="EcoSport">EcoSport</option>
+          <option value="Swift">Swift</option>
+          <option value="i20">i20</option>
+          <option value="Nexon">Nexon</option>
+        </select>
+
+        <select id="price">
+          <option>Price Range</option>
+          <option value="0-100000">₹0 - ₹1,00,000</option>
+          <option value="100000-300000">₹1,00,000 - ₹3,00,000</option>
+          <option value="300000-500000">₹3,00,000 - ₹5,00,000</option>
+          <option value="500000-1000000">₹5,00,000 - ₹10,00,000</option>
+          <option value="1000000+">₹10,00,000+</option>
+        </select>
+
+        <select id="location">
+          <option>Location</option>
+          <option value="Mumbai">Mumbai</option>
+          <option value="Delhi">Delhi</option>
+          <option value="Bangalore">Bangalore</option>
+          <option value="Chennai">Chennai</option>
+          <option value="Pune">Pune</option>
+        </select>
+      </div>
+      <section class="car-carousel">
+        <button class="carousel-btn left"
+          onclick="scrollCarousel(-1)">&#8249;</button>
+
+        <div class="car-listings" id="carTrack"></div>
+        <button class="carousel-btn right"
+          onclick="scrollCarousel(1)">&#8250;</button>
+      </section>
+
+      <!-- Sell Your Car Section -->
+      <section class="sell-car">
+        <h2>WANT TO SELL YOUR CAR?</h2>
+        <div class="form-image-container">
+          <form id="sellCarForm">
+            <form id="sellCarForm">
+              <input type="text" id="carDetails" placeholder="Car Details"
+                required>
+              <input type="text" id="carPrice" placeholder="Price" required>
+              <input type="text" id="carImageURL"
+                placeholder="Upload Image (URL)" required>
+              <button type="submit">Get a Free Quote</button>
+              <audio id="carPass" src="/sound/car-pass.mp3"></audio>
+            </form>
+
+          </form>
+          <div class="car-image-container">
+            <img src="images/imgcar.png" alt="Car Image" id="car-image"
+              class="car-image">
+            <audio id="carSound" src="sound/car-horn-6408.mp3"></audio>
+          </div>
+
+        </div>
+      </section>
+    </div>
+    <!-- Why Choose Us Section -->
+    <section class="why-choose">
+      <h2>WHY CHOOSE TRUE CARS?🚗</h2>
+      <ul>
+        <li><i class="fas fa-users"></i> Trusted by 1000s Customers</li>
+        <li><i class="fas fa-car"></i> Verified Car Listings</li>
+        <li><i class="fas fa-file-alt"></i> Hassle-Free Documentation</li>
+        <li><i class="fas fa-handshake"></i> Quick Resale Support</li>
+      </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>ABOUT | FAQ | Contact | 2024 | 123 Main Street, Mumbai,
+        Maharashtra</p>
+      <p><i class="fas fa-phone" style="color: red;"></i> 1234-456-789</p>
+    </footer>
+
+    <script src="./car.js"></script>
+
+  </body>
+
+</html>

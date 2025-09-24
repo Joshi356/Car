@@ -1,0 +1,310 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body styling */
+body,
+html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+
+/* Header / Hero Section */
+.hero-section {
+    position: relative;
+    background-image: url('images/bluecarr.jpg');
+    background-size: cover;
+    background-position: center;
+    color: whitesmoke;
+    padding: 30vh 7vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero-section * {
+    position: relative;
+    z-index: 1; /* Ensures text appears above the dark overlay */
+}
+
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* darkens the background image */
+    z-index: 0;
+}
+
+
+.hero-section h1 {
+    font-size: 4em;
+    background: linear-gradient(200deg, rgb(183, 145, 219), blueviolet);
+    background-clip: text;
+    opacity: 80%;
+    animation: glow 2s ease infinite alternate;
+    -webkit-text-stroke-width: 2px dotted black;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 200px rgb(41, 0, 82);
+    }
+
+    to {
+        text-shadow: 0 0 50px blueviolet;
+    }
+}
+
+
+.hero-section p {
+    padding: 10px;
+    
+    font-size: 1.2em;
+}
+
+.hero-section button {
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 1.5em;
+    background-color: #0056b3;
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    border: 1px dotted beige;
+    cursor: pointer;
+    transition: all ease 0.5s;
+
+}
+
+.hero-section button:hover {
+    background-color: blueviolet;
+    transform: scale(1.05);
+}
+
+/* Buy a Car Section */
+.buy-car {
+    padding: 40px 20px;
+    background-color: #fff;
+}
+
+.buy-car h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: black;
+    font-size: 1.2em;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+
+}
+
+.filters select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1.8px solid #ccc;
+    font-size: 1em;
+}
+
+.filters select:hover {
+    background-color: blueviolet;
+    animation-duration: calc(0.3s);
+    color: aliceblue;
+}
+
+/*want to buy car section*/
+.car-carousel {
+    position: relative;
+    padding: 20px 0;
+    overflow: hidden;
+}
+
+.car-listings {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 50px;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+    padding: 10px;
+    /* important for horizontal scroll */
+}
+
+.car-listings::-webkit-scrollbar {
+    display: none;
+    /* hide scroll bar */
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    font-size: 24px;
+    padding: 10px 14px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.carousel-btn.left {
+    left: 5px;
+}
+
+.carousel-btn.right {
+    right: 5px;
+}
+
+.car {
+    background-color: #d4d4d4;
+    padding: 5px;
+    margin: 20px 0px;
+    border-radius: 10px;
+    text-align: center;
+    min-width: 260px;
+    height: fit-content;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.2s all ease;
+}
+
+.car:hover {
+    z-index: 1;
+    transform: scale(1.2);
+    box-shadow: 0 2px 8px rgba(176, 18, 121, 0.728);
+    background-color: #9d1c83;
+}
+
+.car img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* Sell Car Section */
+.form-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    /* Makes it responsive for small screens */
+    margin-top: 20px;
+}
+
+/*Sell Your Car Section*/
+.sell-car {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.sell-car h2 {
+    margin-bottom: 20px;
+    font-size: 1.2em;
+    text-align: center;
+    margin-right: 370px;
+}
+
+.sell-car form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.sell-car input {
+    padding: 20px;
+    width: 350px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-size: 1em;
+}
+
+.sell-car button {
+    padding: 20px 40px;
+    background-color: #676767;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.sell-car button:hover {
+    background-color: #9d1c83;
+}
+
+/* Why Choose Section */
+.why-choose {
+    background-color: #f9f9f9;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.why-choose h2 {
+    margin-bottom: 20px;
+    font-size: 1.2em;
+}
+
+
+.why-choose ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    font-size: 1em;
+
+}
+
+.why-choose li:hover {
+    background-color: blueviolet;
+    animation-duration: calc(0.3s);
+}
+
+.why-choose li {
+    background-color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+.car-image {
+    width: 350px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+    filter: hue-rotate(30deg);
+    transition: all ease 0.5s;
+}
+
+.car-image-container:hover .car-image{
+    transform: scaleX(-1.09);
+    filter: hue-rotate(-10deg);
+}
+
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: blueviolet;
+    font-size: 1em;
+}
